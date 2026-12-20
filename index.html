@@ -1,13 +1,185 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>kundana-portfolio</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.jsx"></script>
-  </body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Kundana Batchu · A Mind in Motion</title>
+<link rel="icon" href="favicon.ico?v=2" sizes="any">
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kundana-batchu-portfolio.netlify.app/">
+<meta property="og:title" content="Kundana Batchu · Software Engineering &amp; AI">
+<meta property="og:description" content="Try a Wordly puzzle, follow an AI mock interview, or explore how PolicyPulse compares policy goals with outcomes.">
+<meta property="og:image" content="https://kundana-batchu-portfolio.netlify.app/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Kundana Batchu, software engineering and AI, beside a wireframe flower">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://kundana-batchu-portfolio.netlify.app/social-card.png">
+<link rel="preload" as="image" href="hero.webp">
+
+
+
+<link rel="stylesheet" href="styles.css"></head><body><canvas id="field" aria-hidden="true"></canvas><div class="cursor" aria-hidden="true"></div>
+<nav aria-label="Main"><a class="mark" href="#home">kb.</a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links" hidden>Menu</button><div id="nav-links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<main>
+<section class="hero" id="home"><div class="bloom-stage" aria-hidden="true"><img id="bloom-image" src="hero.webp" fetchpriority="high" alt=""><canvas id="bloom-motion"></canvas></div><div class="hero-copy"><small>Kundana / A mind in motion</small><h1>Kundana<span>Batchu.</span></h1><p>Computer science, artificial intelligence and the curiosity to make things work better.</p><div class="actions"><a class="link" href="#work">Explore my work ↘</a></div></div><div class="hero-bottom"><small>India · Developer</small><small>Move your cursor to disturb the field</small></div></section>
+<section class="intro reveal" id="about"><div><small>01 / A little about me</small><h2>Curiosity, then computation.</h2><div class="metrics"><div><strong>2119</strong><span>Peak LeetCode rating</span></div><div><strong>500+</strong><span>Problems solved</span></div></div></div><div><p>I chose computer science because I wanted to understand how people built things I take for granted. When I send a message, for instance, how do the words on my screen become pulses of light in a fibre optic cable, then words on someone else’s screen?</p>
+<p>With AI, I keep coming back to one small word, “it”. In “the glass fell and it broke,” I know what broke. I’m curious about what happens inside a transformer as it connects those words, and what part attention plays.</p>
+<p>I love drawing, and it’s changed how I read comics. Sometimes I stop at a panel because a character suddenly looks startled. Did the artist raise the eyebrow or just leave a little more white around the iris? I notice those little details in my own sketches, too. When I drew five eyes from imagination, I was struck by how a few pencil strokes could give each one a different expression.</p>
+<button id="show-art" type="button" aria-haspopup="dialog">Take a look at a few of my sketches.</button></div></section>
+<section class="skills reveal" id="skills"><div><small>02 / Technical skills</small><h2>What I work with.</h2></div><dl><div><dt>Languages</dt><dd>Java, Python, SQL, JavaScript</dd></div><div><dt>Computer science</dt><dd>Data structures and algorithms, object-oriented programming, operating systems, database systems</dd></div><div><dt>Backend</dt><dd>Node.js, Express.js, FastAPI, REST APIs</dd></div><div><dt>Frontend</dt><dd>React, HTML5, CSS3</dd></div><div><dt>Databases</dt><dd>MySQL, MongoDB, Qdrant</dd></div><div><dt>AI and machine learning</dt><dd>TensorFlow, CNNs, NLP, large language models, retrieval-augmented generation, semantic search</dd></div><div><dt>Tools</dt><dd>Git, GitHub, Postman, Jupyter Notebook, VS Code</dd></div></dl></section>
+<section class="work reveal" id="work"><small>03 / Selected work</small><h2>Things I've built.</h2>
+<div class="features">
+<article class="feature"><div><small>Node.js · MongoDB · Groq · Tavus</small><h3>HireMeAI</h3><p>I built a mock interviewer that uses a résumé and job description to ask tailored questions and give feedback. The project placed third at a hackathon.</p>
+<p class="role">I worked on the backend, storing candidate profiles and résumé data in MongoDB. I integrated Tavus so candidates could practise answering questions in a conversation with an AI avatar.</p><a class="link" href="https://github.com/Kundana17/HireMe-AI" target="_blank" rel="noopener">View HireMeAI on GitHub ↗</a>
+<details><summary>Review HireMeAI</summary>
+<form class="contact-form review" name="hiremeai-reviews" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="hiremeai-reviews"><input type="hidden" name="subject" data-remove-prefix value="Portfolio | HireMeAI review">
+<p hidden><label>Leave empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<label for="hiremeai-reviews-name">Reviewer</label><input id="hiremeai-reviews-name" name="name" placeholder="Optional" maxlength="80" autocomplete="name">
+<label for="hiremeai-reviews">HireMeAI feedback</label>
+<textarea placeholder="What worked well? What would you change?" id="hiremeai-reviews" name="review" required maxlength="1500" rows="4"></textarea>
+<small>Sent privately to Kundana</small>
+<button class="send" type="submit">Send review ↗</button><div role="status"></div></form></details></div><figure><div class="stage"><small>Interactive example · Sample data</small>
+<svg viewBox="0 0 360 92" aria-hidden="true"><path d="M106 46h23l-6 -5m6 5-6 5M231 46h23l-6 -5m6 5-6 5" stroke="currentColor" fill="none"/><g class="selected"><rect x="4" y="20" width="102" height="52" rx="8" stroke="currentColor" fill="none"/><text x="55" y="51" text-anchor="middle" fill="currentColor" font-size="15">Match</text></g><g class=""><rect x="129" y="20" width="102" height="52" rx="8" stroke="currentColor" fill="none"/><text x="180" y="51" text-anchor="middle" fill="currentColor" font-size="15">Interview</text></g><g class=""><rect x="254" y="20" width="102" height="52" rx="8" stroke="currentColor" fill="none"/><text x="305" y="51" text-anchor="middle" fill="currentColor" font-size="15">Feedback</text></g></svg>
+<div aria-live="polite"><strong>Backend engineering intern</strong><output>The role calls for fast APIs. The candidate built a product search endpoint with Express and MySQL.</output></div></div>
+<div class="vision-tabs" role="group" aria-label="Explore HireMeAI"><button type="button" aria-pressed="true" data-title="Backend engineering intern" data-detail="The role calls for fast APIs. The candidate built a product search endpoint with Express and MySQL.">01 Match</button><button type="button" aria-pressed="false" data-title="A question about latency" data-detail="“Your product catalog grows to 200,000 rows. How would you find out why search has slowed down?”">02 Interview</button><button type="button" aria-pressed="false" data-title="Make the result measurable" data-detail="You explained indexing. Strengthen your answer by showing the query plan and comparing response times before and after the change.">03 Feedback</button></div></figure></article>
+<article class="feature"><div><small>React · FastAPI · Qdrant · Llama 3.3</small><h3>PolicyPulse</h3><p>I built a multi-agent system that retrieves policy evidence and compares what a policy promised with what people experienced.</p>
+<p class="role">I built the retrieval pipeline. I used Sentence Transformers and Qdrant to find relevant passages even when a question used different wording from the policy. I then refined how we passed that evidence to Llama 3.3.</p><a class="link" href="https://github.com/Kundana17/PolicyPulse-MAS" target="_blank" rel="noopener">View PolicyPulse on GitHub ↗</a>
+<details><summary>Review PolicyPulse</summary>
+<form class="contact-form review" name="policypulse-reviews" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="policypulse-reviews"><input type="hidden" name="subject" data-remove-prefix value="Portfolio | PolicyPulse review">
+<p hidden><label>Leave empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<label for="policypulse-reviews-name">Reviewer</label><input id="policypulse-reviews-name" name="name" placeholder="Optional" maxlength="80" autocomplete="name">
+<label for="policypulse-reviews">PolicyPulse feedback</label>
+<textarea placeholder="What worked well? What would you change?" id="policypulse-reviews" name="review" required maxlength="1500" rows="4"></textarea>
+<small>Sent privately to Kundana</small>
+<button class="send" type="submit">Send review ↗</button><div role="status"></div></form></details></div><figure><div class="stage"><small>Interactive example · Sample data</small>
+<svg viewBox="0 0 360 92" aria-hidden="true"><path d="M106 46h23l-6 -5m6 5-6 5M231 46h23l-6 -5m6 5-6 5" stroke="currentColor" fill="none"/><g class="selected"><rect x="4" y="20" width="102" height="52" rx="8" stroke="currentColor" fill="none"/><text x="55" y="51" text-anchor="middle" fill="currentColor" font-size="15">Intent</text></g><g class=""><rect x="129" y="20" width="102" height="52" rx="8" stroke="currentColor" fill="none"/><text x="180" y="51" text-anchor="middle" fill="currentColor" font-size="15">Retrieval</text></g><g class=""><rect x="254" y="20" width="102" height="52" rx="8" stroke="currentColor" fill="none"/><text x="305" y="51" text-anchor="middle" fill="currentColor" font-size="15">Audit</text></g></svg>
+<div aria-live="polite"><strong>Access to public transit</strong><output>A city aims to bring a bus stop within walking distance of 90% of households. Did it reach that goal?</output></div></div>
+<div class="vision-tabs" role="group" aria-label="Explore PolicyPulse"><button type="button" aria-pressed="true" data-title="Access to public transit" data-detail="A city aims to bring a bus stop within walking distance of 90% of households. Did it reach that goal?">01 Intent</button><button type="button" aria-pressed="false" data-title="Find the matching evidence" data-detail="Semantic search retrieves a survey for the same city and year. It reports that 74% of households meet the walking-distance standard.">02 Retrieval</button><button type="button" aria-pressed="false" data-title="16 percentage points short" data-detail="The auditor compares the 90% target with 74% coverage. The gap shows how far the city fell short. The survey alone cannot explain why.">03 Audit</button></div></figure></article><article class="feature"><div><small>HTML · CSS · JavaScript</small><h3>Wordly</h3><p>How quickly can you unscramble a word? Try a round here, then play the full game for daily challenges, power-ups and adaptive difficulty.</p>
+<p class="role">I built and deployed Wordly myself, from shuffling letters and checking answers to keeping the timer, hints and score in sync across rounds.</p><a class="link" href="https://wordly-play.netlify.app/" target="_blank" rel="noopener">Play Wordly ↗</a> <a class="link source-link" href="https://github.com/Kundana17/Wordly" target="_blank" rel="noopener">View Wordly on GitHub ↗</a>
+<details><summary>Review Wordly</summary>
+<form class="contact-form review" name="wordly-reviews" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field">
+<input type="hidden" name="form-name" value="wordly-reviews"><input type="hidden" name="subject" data-remove-prefix value="Portfolio | Wordly review">
+<p hidden><label>Leave empty<input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
+<label for="wordly-reviews-name">Reviewer</label><input id="wordly-reviews-name" name="name" placeholder="Optional" maxlength="80" autocomplete="name">
+<label for="wordly-reviews">Wordly feedback</label>
+<textarea placeholder="What worked well? What would you change?" id="wordly-reviews" name="review" required maxlength="1500" rows="4"></textarea>
+<small>Sent privately to Kundana</small>
+<button class="send" type="submit">Send review ↗</button><div role="status"></div></form></details></div><figure class="puzzle"><small>Wordly / Try a round</small>
+<p id="hint">Tap the letters to spell a word meaning “to flower”.</p>
+<output id="answer" aria-live="polite">_ _ _ _ _</output>
+<div class="tiles"><button type="button">O</button><button type="button">M</button><button type="button">L</button><button type="button">B</button><button type="button">O</button></div>
+<button id="undo" disabled>Undo</button><button id="reset" disabled>Reset</button>
+<div role="status" id="result"></div><a href="https://wordly-play.netlify.app/" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 17px;margin-top:12px;background:#f9deb0;color:var(--bg);border-radius:4px;font-size:15px;font-weight:600">Play the full game ↗</a></figure></article></div></section>
+<section class="experience reveal" id="experience"><div><small>04 / Infosys Springboard · 2025</small><h2>Learning to see.</h2><h3>AI Internship · PawPredict</h3><p>Developed a canine breed classification system using EfficientNet, working with 20,580 images across 120 dog breeds.</p><div class="metrics"><div><strong>90%</strong><span>Test accuracy</span></div><div><strong>120</strong><span>Breeds</span></div><div><strong>25+</strong><span>Breed attributes</span></div></div></div><figure class="vision" id="vision" data-stage="0" aria-labelledby="vision-title">
+<div class="vision-top"><small id="vision-title">PawPredict / How classification works</small><button class="vision-pause" type="button" aria-pressed="false" aria-label="Pause animation">Pause <span aria-hidden="true">Ⅱ</span></button></div>
+<svg viewBox="0 0 440 300" role="img" aria-label="Illustrative dog portrait progressively transformed into feature maps and a classification output">
+<defs><pattern id="vision-grid" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M18 0H0V18" fill="none" stroke="#9d8ba3" stroke-opacity=".12" stroke-width=".6"/></pattern><clipPath id="vision-clip"><rect x="16" y="12" width="270" height="266" rx="2"/></clipPath><linearGradient id="scan-fill" x1="0" x2="1"><stop stop-color="#c8b4d2" stop-opacity="0"/><stop offset="1" stop-color="#c8b4d2" stop-opacity=".16"/></linearGradient><g id="dog-outline" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M98 133C89 113 78 91 66 74Q58 64 64 51Q69 38 88 48L118 69Q143 59 169 67L205 45Q221 37 224 54Q225 81 206 129Q214 157 199 184L181 205Q170 218 149 217Q127 219 115 205L96 183Q83 160 98 133Z"/><path d="M102 120Q86 91 73 60Q95 66 115 84M200 119Q215 82 216 57Q193 68 181 83M107 131Q119 120 135 130M165 130Q181 120 193 132M131 147Q128 166 111 176M168 147Q172 166 188 177M110 176Q118 196 149 194Q180 196 189 177M136 184Q149 180 162 184Q160 191 149 196Q138 191 136 184M149 196V203M133 205Q149 214 166 205M115 205Q105 229 87 244M181 205Q193 229 211 244M87 244Q149 264 211 244"/><path d="M118 139Q127 131 136 139Q127 146 118 139ZM164 139Q174 131 183 139Q174 146 164 139Z"/><circle cx="128" cy="139" r="2.6" fill="currentColor"/><circle cx="174" cy="139" r="2.6" fill="currentColor"/><path d="M140 96Q149 88 158 96M148 104V118M107 158l-8 5m94-5 8 5M121 181l-4 2m63-2 4 2" opacity=".6"/></g></defs>
+<rect x="16" y="12" width="270" height="266" fill="url(#vision-grid)" stroke="#9d8ba3" stroke-opacity=".24"/>
+<path d="M16 33V12H37M265 12H286V33M16 257V278H37M265 278H286V257" fill="none" stroke="#c4b2cb" stroke-opacity=".8"/>
+<g clip-path="url(#vision-clip)"><use href="#dog-outline" color="#d3c4d9" stroke="currentColor" stroke-width="1.65" class="vision-dog"/>
+<g class="vision-features" fill="none" stroke="#c4afd0" stroke-width=".85"><path d="M66 51L115 84L98 133L128 139L149 96L174 139L206 129L181 83L224 54M98 133L111 176L149 194L188 177L206 129M128 139L149 184L174 139M115 205L149 194L181 205" stroke-dasharray="3 4"/><g fill="#e5dfe7" stroke="none"><circle cx="115" cy="84" r="3"/><circle cx="181" cy="83" r="3"/><circle cx="128" cy="139" r="3"/><circle cx="174" cy="139" r="3"/><circle cx="149" cy="184" r="3"/><circle cx="111" cy="176" r="2.5"/><circle cx="188" cy="177" r="2.5"/></g><rect x="107" y="121" width="88" height="29" stroke-dasharray="4 3"/><rect x="109" y="170" width="81" height="37" stroke-dasharray="4 3"/></g>
+<g class="vision-scan"><rect x="-48" y="12" width="48" height="266" fill="url(#scan-fill)"/><path d="M0 12V278" stroke="#d9c7e1" stroke-width="1"/></g></g>
+<g class="vision-output" font-family="system-ui, sans-serif" font-size="10" fill="#b6a8bc"><path d="M286 145H307M307 72V218M307 72H321M307 145H321M307 218H321" stroke="#9d8ba3" stroke-opacity=".65" fill="none"/><g class="vision-node node-0"><rect x="321" y="52" width="104" height="40" rx="2" fill="#28212c" stroke="#9d8ba3" stroke-opacity=".55"/><text x="330" y="68">01 / Input</text><text x="330" y="81" font-size="9">Image pixels</text></g><g class="vision-node node-1"><rect x="321" y="125" width="104" height="40" rx="2" fill="#28212c" stroke="#9d8ba3" stroke-opacity=".55"/><text x="330" y="141">02 / Features</text><text x="330" y="154" font-size="9">Learned patterns</text></g><g class="vision-node node-2"><rect x="321" y="198" width="104" height="40" rx="2" fill="#28212c" stroke="#9d8ba3" stroke-opacity=".55"/><text x="330" y="214">03 / Prediction</text><text x="330" y="227" font-size="9">120 breed classes</text></g></g></svg>
+<div class="vision-tabs" role="group" aria-label="Explore classification stages"><button type="button" data-step="0" aria-pressed="true">01 Input</button><button type="button" data-step="1" aria-pressed="false">02 Features</button><button type="button" data-step="2" aria-pressed="false">03 Prediction</button></div><figcaption id="vision-description">An input image supplies the pixels the model learns from.</figcaption><small class="vision-note">Illustrative animation · not a live model inference</small></figure></section>
+<section class="reveal"><small>05 / Recognition</small><h2>Milestones.</h2><div class="milestone">Frontend Hackathon <span>1st of 40 teams</span></div><div class="milestone">MERN Hackathon (HireMe AI) <span>3rd of 35 teams</span></div><div class="milestone">NPTEL Algorithms &amp; Machine Learning <span>Silver, top 5% in both</span></div><div class="milestone">College DSA Contest <span>6th of 57 teams</span></div></section>
+<section class="contact reveal" id="contact"><div class="contact-copy"><small>06 / Contact</small><h2>Let's build something<br>meaningful.</h2><p>Have an opportunity, a project in mind, or just something to share? I'd love to hear from you.</p><a class="link" href="https://github.com/Kundana17">GitHub ↗</a><a class="link" href="https://www.linkedin.com/in/kundana-batchu">LinkedIn ↗</a></div>
+<form class="contact-form" id="contact-form" name="portfolio-contact" method="POST" action="/" data-netlify="true" netlify-honeypot="bot-field"><input type="hidden" name="form-name" value="portfolio-contact"><input type="hidden" name="subject" data-remove-prefix value="Portfolio | Contact enquiry"><p hidden><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p><label for="sender-name">Name</label><input id="sender-name" name="name" type="text" autocomplete="name" required maxlength="120" placeholder="Full name"><label for="sender-email">Email</label><input id="sender-email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@example.com"><label for="sender-purpose">Purpose</label><select id="sender-purpose" name="purpose" required><option value="" selected disabled>Select a purpose</option><option>Internship / job opportunity</option><option>Project collaboration</option><option>Research / academic inquiry</option><option>Feedback or general inquiry</option><option>Other</option></select><label for="sender-message">Message</label><textarea id="sender-message" name="message" rows="4" required maxlength="4000" placeholder="Tell me a little about what you have in mind…"></textarea><div class="form-foot"><button class="send" type="submit">Send message <span aria-hidden="true">↗</span></button><p class="privacy-note">Your details will be used to respond to your inquiry.</p></div><p id="form-status" role="status" aria-live="polite"></p></form></section></main>
+<footer><small>Kundana Batchu</small><small>Designed to be explored.</small></footer>
+<script>
+const hero=document.querySelector('.hero'),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;const pointer={x:-1000,y:-1000,force:0},target={x:-1000,y:-1000,force:0};const field=document.querySelector('#field'),ctx=field.getContext('2d'),cursor=document.querySelector('.cursor');let w,h,last=0;function resizeField(){w=innerWidth;h=innerHeight;field.width=w;field.height=h;paint(0)}function paint(t){ctx.clearRect(0,0,w,h);let time=reduce?0:t*.0005;for(let i=0;i<48;i++){ctx.beginPath();for(let j=0;j<=100;j++){let u=j/100,x=u*w,y=h*.5+(i-24)*4.2+Math.sin(u*7+time+i*.045)*55+Math.sin(u*13-time+i*.04)*19;let dx=x-pointer.x,dy=y-pointer.y,f=Math.exp(-(dx*dx+dy*dy)/14000)*pointer.force;x+=dx*f*.5;y+=dy*f*.95;j?ctx.lineTo(x,y):ctx.moveTo(x,y)}ctx.strokeStyle=`rgba(177,151,188,${.075+.105*Math.sin(i/48*Math.PI)})`;ctx.lineWidth=.65;ctx.stroke()}if(pointer.force>.01){let g=ctx.createRadialGradient(pointer.x,pointer.y,0,pointer.x,pointer.y,180);g.addColorStop(0,`rgba(157,139,163,${pointer.force*.10})`);g.addColorStop(1,'rgba(157,139,163,0)');ctx.fillStyle=g;ctx.fillRect(0,0,w,h)}}function animate(t){requestAnimationFrame(animate);if(document.hidden||t-last<32)return;last=t;pointer.x+=(target.x-pointer.x)*.12;pointer.y+=(target.y-pointer.y)*.12;pointer.force+=(target.force-pointer.force)*.07;paint(t);cursor.style.transform=`translate(${pointer.x}px,${pointer.y}px)`;cursor.style.opacity=pointer.force}addEventListener('resize',resizeField);resizeField();if(!reduce){addEventListener('pointermove',e=>{if(e.pointerType==='touch')return;if(!target.force){pointer.x=e.clientX;pointer.y=e.clientY}target.x=e.clientX;target.y=e.clientY;target.force=1;cursor.classList.toggle('active',!!e.target.closest('a,button'))},{passive:true});document.documentElement.addEventListener('pointerleave',()=>target.force=0);requestAnimationFrame(animate);if('IntersectionObserver'in window){document.body.classList.add('motion');const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('shown');io.unobserve(e.target)}}),{threshold:.08});document.querySelectorAll('.reveal').forEach(e=>io.observe(e))}}
+// Image-based mesh deformation: preserve the exact reference silhouette.
+(()=>{const stage=document.querySelector('.bloom-stage'),img=document.querySelector('#bloom-image'),canvas=document.querySelector('#bloom-motion');if(reduce)return;const gl=canvas.getContext('webgl',{alpha:true,premultipliedAlpha:false,antialias:false});function fallback(){const c=canvas.cloneNode(false);canvas.replaceWith(c);const g=c.getContext('2d');if(!g)return;let visible=true,raf=0,last=0,w=0,h=0,d=1;function resize(){let r=stage.getBoundingClientRect();w=r.width;h=r.height;d=Math.min(devicePixelRatio||1,1.4);c.width=Math.round(w*d);c.height=Math.round(h*d);g.setTransform(d,0,0,d,0,0)}new ResizeObserver(resize).observe(stage);resize();function draw(t){if(!w||!h)return;g.clearRect(0,0,w,h);let r=stage.getBoundingClientRect(),px=(pointer.x-r.left)/w,py=(pointer.y-r.top)/h,force=pointer.force,steps=96;for(let i=0;i<steps;i++){let v=i/steps,sy=Math.floor(v*img.naturalHeight),ey=Math.min(img.naturalHeight,Math.ceil((i+1)/steps*img.naturalHeight)+1),y=v*h;let local=Math.exp(-((v-py)**2*12+(px-.5)**2*4))*force;let shift=w*(.006*Math.sin(v*9+t*.00085)*(1-v)+(.5-px)*local*.055);g.drawImage(img,0,sy,img.naturalWidth,ey-sy,shift,y,w,(ey-sy)*h/img.naturalHeight)}}function tick(t){raf=0;if(!visible||document.hidden)return;if(t-last>30){draw(t);last=t}raf=requestAnimationFrame(tick)}function start(){if(!raf&&visible&&!document.hidden)raf=requestAnimationFrame(tick)}function stop(){if(raf)cancelAnimationFrame(raf);raf=0}draw(0);stage.classList.add('animated');if('IntersectionObserver'in window)new IntersectionObserver(([e])=>{visible=e.isIntersecting;visible?start():stop()}).observe(stage);document.addEventListener('visibilitychange',()=>document.hidden?stop():start());start()}if(!gl){if(img.complete&&img.naturalWidth)fallback();else img.addEventListener('load',fallback,{once:true});return;}
+const vs=`attribute vec2 pos;varying vec2 uv;void main(){uv=pos*.5+.5;gl_Position=vec4(pos,0.,1.);}`;
+const fs=`precision mediump float;varying vec2 uv;uniform sampler2D tex;uniform vec2 mouse;uniform float strength;uniform float time;void main(){vec2 p=vec2(uv.x,1.-uv.y);vec2 v=p-mouse;float f=exp(-dot(v,v)*15.)*strength;vec2 q=p-v*f*.10;float petal=(1.-smoothstep(.19,.94,p.y));q.x+=sin(p.y*9.+time*.85)*.006*petal; q.y+=sin(p.x*10.+time*.65)*.004*petal; q+=(p-.5)*sin(time*.55)*.009;vec4 c=texture2D(tex,clamp(q,0.,1.));gl_FragColor=c;}`;
+function shader(type,code){let s=gl.createShader(type);gl.shaderSource(s,code);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));return s}
+function init(){try{const prog=gl.createProgram();gl.attachShader(prog,shader(gl.VERTEX_SHADER,vs));gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,fs));gl.linkProgram(prog);if(!gl.getProgramParameter(prog,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(prog));gl.useProgram(prog);const buf=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buf);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);let loc=gl.getAttribLocation(prog,'pos');gl.enableVertexAttribArray(loc);gl.vertexAttribPointer(loc,2,gl.FLOAT,false,0,0);const tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MAG_FILTER,gl.LINEAR);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,img);const mouse=gl.getUniformLocation(prog,'mouse'),strength=gl.getUniformLocation(prog,'strength'),time=gl.getUniformLocation(prog,'time');let visible=true,raf=0,last=0;function resize(){let r=stage.getBoundingClientRect(),d=Math.min(devicePixelRatio||1,1.4);canvas.width=Math.max(1,Math.round(r.width*d));canvas.height=Math.max(1,Math.round(r.height*d));gl.viewport(0,0,canvas.width,canvas.height)}new ResizeObserver(resize).observe(stage);resize();function draw(t){let r=stage.getBoundingClientRect();gl.uniform2f(mouse,(pointer.x-r.left)/r.width,(pointer.y-r.top)/r.height);gl.uniform1f(strength,pointer.force);gl.uniform1f(time,t*.001);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}function tick(t){raf=0;if(!visible||document.hidden)return;if(t-last>24){draw(t);last=t}raf=requestAnimationFrame(tick)}function start(){if(!raf&&visible&&!document.hidden)raf=requestAnimationFrame(tick)}function stop(){if(raf)cancelAnimationFrame(raf);raf=0}draw(0);stage.classList.add('animated');if('IntersectionObserver'in window)new IntersectionObserver(([e])=>{visible=e.isIntersecting;visible?start():stop()}).observe(stage);document.addEventListener('visibilitychange',()=>document.hidden?stop():start());canvas.addEventListener('webglcontextlost',e=>{e.preventDefault();stop();stage.classList.remove('animated')});start()}catch(e){console.warn('Flower animation fallback',e);fallback()}}if(img.complete&&img.naturalWidth)init();else img.addEventListener('load',init,{once:true})})();
+
+// Interactive, illustrative classification stages (no real model or input upload).
+(()=>{const v=document.querySelector('#vision'),tabs=[...v.querySelectorAll('[data-step]')],pause=v.querySelector('.vision-pause'),desc=v.querySelector('#vision-description');const descriptions=['An input image supplies the pixels the model learns from.','EfficientNet learns visual patterns that help distinguish breeds. The highlighted landmarks here are illustrative, not actual model activations.','The classifier scores 120 possible breed classes and selects a prediction.'];let step=0,paused=reduce,visible=false,timer;function select(i){step=i;v.dataset.stage=i;tabs.forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));desc.textContent=descriptions[i]}function sync(){clearInterval(timer);v.classList.toggle('paused',paused||!visible||document.hidden);pause.setAttribute('aria-pressed',String(paused));pause.setAttribute('aria-label',paused?'Resume animation':'Pause animation');pause.innerHTML=paused?'Play <span aria-hidden="true">▷</span>':'Pause <span aria-hidden="true">Ⅱ</span>';if(!paused&&visible&&!document.hidden)timer=setInterval(()=>select((step+1)%3),4000)}tabs.forEach((b,i)=>b.addEventListener('click',()=>{paused=true;select(i);sync()}));pause.addEventListener('click',()=>{paused=!paused;sync()});if('IntersectionObserver'in window)new IntersectionObserver(([e])=>{visible=e.isIntersecting;sync()},{threshold:.15}).observe(v);else{visible=true;sync()}document.addEventListener('visibilitychange',sync);})();
+// Netlify strips data-netlify from the form during successful form detection.
+(()=>{const form=document.querySelector('#contact-form'),status=document.querySelector('#form-status'),button=form.querySelector('.send');form.addEventListener('submit',async e=>{e.preventDefault();if(!form.reportValidity())return;if(location.protocol==='file:'||form.hasAttribute('data-netlify')){status.textContent='Preview only. Your message was not sent. Enable Netlify Forms and redeploy to activate delivery.';return}button.disabled=true;status.textContent='Sending…';try{const response=await fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(form)).toString()});if(!response.ok)throw Error('Submission failed');form.reset();status.textContent='Thank you. Your message has been submitted.'}catch(err){status.textContent='Could not send your message. Please try again or contact me through LinkedIn.'}finally{button.disabled=false}})})();
+
+// Collapse the navigation into a menu on small screens.
+(() => {
+  const nav = document.querySelector('nav'), toggle = nav.querySelector('.menu-toggle'), links = nav.querySelector('#nav-links');
+  const small = matchMedia('(max-width: 700px)');
+  const setOpen = open => {
+    nav.classList.toggle('open', open);
+    toggle.setAttribute('aria-expanded', String(open));
+    toggle.textContent = open ? 'Close' : 'Menu';
+  };
+  toggle.hidden = false;
+  nav.classList.add('has-menu');
+  toggle.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+  links.addEventListener('click', e => { if (e.target.closest('a')) setOpen(false); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { setOpen(false); toggle.focus(); } });
+  document.addEventListener('click', e => { if (!nav.contains(e.target)) setOpen(false); });
+  small.addEventListener('change', () => setOpen(false));
+})();
+document.querySelectorAll('.feature').forEach(card => {
+  const controls = card.querySelectorAll('.vision-tabs button');
+  const nodes = card.querySelectorAll('svg g');
+  controls.forEach((button, index) => button.addEventListener('click', () => {
+    controls.forEach((item, i) => {
+      item.setAttribute('aria-pressed', i === index);
+      nodes[i].classList.toggle('selected', i === index);
+    });
+    card.querySelector('strong').textContent = button.dataset.title;
+    card.querySelector('output').textContent = button.dataset.detail;
+  }));
+});
+
+const tiles = [...document.querySelectorAll('.tiles button')];
+const historyTiles = [];
+const undo = document.querySelector('#undo'), reset = document.querySelector('#reset');
+function drawPuzzle() {
+  const word = historyTiles.map(tile => tile.textContent).join('');
+  const solved = word === 'BLOOM';
+  document.querySelector('#answer').textContent = [...word.padEnd(5, '_')].join(' ');
+  document.querySelector('#result').textContent = solved ? 'You got it! Play Wordly for another round.' :
+    word.length === 5 ? 'Try a different order. Undo or reset to try again.' : '';
+  tiles.forEach(tile => tile.disabled = historyTiles.includes(tile));
+  undo.disabled = solved || !word.length;
+  reset.disabled = !word.length;
+}
+tiles.forEach(tile => tile.onclick = () => { historyTiles.push(tile); drawPuzzle(); });
+undo.onclick = () => { historyTiles.pop(); drawPuzzle(); };
+reset.onclick = () => { historyTiles.length = 0; drawPuzzle(); };
+
+document.querySelectorAll('.review').forEach(form => {
+  const status = form.querySelector('[role=status]');
+  const button = form.querySelector('button');
+  form.onsubmit = async event => {
+    event.preventDefault();
+    if (!form.elements.review.value.trim()) {
+      status.textContent = 'Please write a review first.';
+      return;
+    }
+    if (location.protocol === 'file:' || form.hasAttribute('data-netlify')) {
+      status.textContent = 'Preview only. Reviews are available on the deployed portfolio.';
+      return;
+    }
+    button.disabled = true;
+    status.textContent = 'Sending…';
+    try {
+      const data = new URLSearchParams(new FormData(form));
+      data.set('name', data.get('name').trim() || 'Anonymous');
+      const response = await fetch('/', {method:'POST', body:data});
+      if (!response.ok) throw Error();
+      form.reset();
+      status.textContent = 'Thanks for sharing your review!';
+    } catch {
+      status.textContent = 'Your review could not be sent. Please try again.';
+    } finally { button.disabled = false; }
+  };
+});
+</script><dialog id="art" aria-labelledby="art-title"><div class="art-panel"><header><div><small>Pencil studies</small><h2 id="art-title">From my sketchbook.</h2></div><button type="button" autofocus id="exit-art">Close ×</button></header><div class="studies"><figure><img src="study4.webp" alt="Five pencil sketches of eyes with different expressions"><figcaption>Eyes drawn from pure imagination.</figcaption></figure><figure><img src="study6.webp" alt="Pencil sketch of portrait in a turban"><figcaption>This one took me ages, but I’m proud of it.</figcaption></figure><figure><img src="study5.webp" alt="Pencil sketch of braided profile"><figcaption>I didn’t even know who he was. I just copied the sketch from a friend who loves anime.</figcaption></figure><figure><img src="study10.webp" alt="Pencil sketch of anya"><figcaption>Anya from <cite>Spy × Family</cite>. She’s so cute. Waka wak!</figcaption></figure><figure><img src="study8.webp" alt="Pencil sketch of lantern"><figcaption>Orientation was so boring I drew a lantern, hoping it would spark a little interest.</figcaption></figure></div><blockquote class="art-note">Everything holds a story if you give it one. <span>Life is yours to paint… let every stroke make it colourful ^v^</span></blockquote></div></dialog>
+<script>
+(()=>{
+ const box=document.getElementById('art'), trigger=document.getElementById('show-art');
+ trigger.addEventListener('click',()=>box.showModal());
+ document.getElementById('exit-art').addEventListener('click',()=>box.close());
+ box.addEventListener('click',e=>{if(e.target===box)box.close()});
+ box.addEventListener('close',()=>trigger.focus({preventScroll:true}));
+})();
+</script></body></html>
